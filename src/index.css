@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@theme{--color-bg:#111114;--color-panel:#18181D;--color-card:#202027;--color-elev:#282830;--color-line:#2e2e38;--color-txt:#F2F2F5;--color-sub:#A1A1AA;--color-mut:#71717A;--color-acc:#8b9cf9}
+html{color-scheme:dark}
+body{background:#111114;color:#F2F2F5;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:14px}
+body.light{background:#F4F4F5;color:#18181B}
+body.light .card{background:#fff!important;border-color:#E4E4E7!important} body.light .inp{background:#fff!important;color:#18181B!important;border-color:#D4D4D8!important}
+body.light .sidebar{background:#fff!important;border-color:#E4E4E7!important} body.light .side-link{color:#3F3F46!important} body.light .side-link.active{background:#EEF2FF!important;color:#3730A3!important}
+.card{background:#202027;border:1px solid #2e2e38;border-radius:10px}
+.sidebar{background:#18181D;border-right:1px solid #2e2e38}
+.side-link{display:flex;gap:10px;align-items:center;padding:7px 10px;border-radius:8px;color:#A1A1AA;font-size:13px;white-space:nowrap}
+.side-link:hover{background:#282830;color:#fff}.side-link.active{background:#2b2f4a;color:#c7d2fe}
+.inp{background:#18181D;border:1px solid #34343f;border-radius:8px;padding:7px 10px;font-size:13px;color:#F2F2F5;width:100%}
+.inp:focus{outline:2px solid #6366f1;outline-offset:0}
+.btn{display:inline-flex;align-items:center;gap:6px;background:#4f46e5;color:#fff;border-radius:8px;padding:7px 12px;font-size:13px;font-weight:500}
+.btn:hover{background:#4338ca}.btn2{display:inline-flex;align-items:center;gap:6px;background:#282830;color:#E4E4E7;border:1px solid #3a3a46;border-radius:8px;padding:6px 11px;font-size:13px}
+.btn2:hover{background:#32323e}.btn-danger{background:#7f1d1d;color:#fecaca;border-radius:8px;padding:6px 11px;font-size:13px}
+label.lbl{display:block;font-size:11px;color:#A1A1AA;margin-bottom:4px;font-weight:500;text-transform:uppercase;letter-spacing:.04em}
+table.tbl{width:100%;border-collapse:collapse;font-size:13px}table.tbl th{color:#A1A1AA;font-weight:500;text-align:left;padding:8px;border-bottom:1px solid #2e2e38;font-size:12px}table.tbl td{padding:7px 8px;border-bottom:1px solid #23232b}
+.badge{display:inline-block;padding:1px 8px;border-radius:999px;font-size:11px;font-weight:500}
+::-webkit-scrollbar{width:8px;height:8px}::-webkit-scrollbar-thumb{background:#34343f;border-radius:8px}
+@media print{aside,header,.noprint{display:none!important}body{background:#fff;color:#000}}
